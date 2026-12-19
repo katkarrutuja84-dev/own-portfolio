@@ -1,12 +1,18 @@
 import { PortfolioData } from '../types';
+import courtBanner from '../assets/images/basketball_hero_banner_1797674980850.jpg';
+import leatherMacro from '../assets/images/basketball_leather_macro_1797674980593.jpg';
+import hoopTwilight from '../assets/images/basketball_hoop_twilight_1797674981210.jpg';
+import bounceMotion from '../assets/images/basketball_bounce_motion_1797674981202.jpg';
+import projectDesk from '../assets/images/project_desk_minimal_1797674980095.jpg';
+import projectGeometry from '../assets/images/project_geometry_abstract_1797674979933.jpg';
 
 export const ASSETS = {
-  courtBanner: '/src/assets/images/basketball_hero_banner_1797674980850.jpg',
-  leatherMacro: '/src/assets/images/basketball_leather_macro_1797674980593.jpg',
-  hoopTwilight: '/src/assets/images/basketball_hoop_twilight_1797674981210.jpg',
-  bounceMotion: '/src/assets/images/basketball_bounce_motion_1797674981202.jpg',
-  projectDesk: '/src/assets/images/project_desk_minimal_1797674980095.jpg',
-  projectGeometry: '/src/assets/images/project_geometry_abstract_1797674979933.jpg',
+  courtBanner,
+  leatherMacro,
+  hoopTwilight,
+  bounceMotion,
+  projectDesk,
+  projectGeometry,
 };
 
 export const DEFAULT_PORTFOLIO: PortfolioData = {
